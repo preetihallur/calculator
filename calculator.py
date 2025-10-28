@@ -14,6 +14,14 @@ sum_result = num1 + num2
 # Perform subtraction
 difference_result = num1 - num2
 
+# Perform subtraction
+product_result = num1 * num2
+
+# Perform subtraction
+division_result = num1 / num2
+
 # Print the results
 print(f"The sum of {num1} and {num2} is: {sum_result}")
 print(f"The difference between {num1} and {num2} is: {difference_result}")
+print(f"The product between {num1} and {num2} is: {product_result}")
+print(f"The division between {num1} and {num2} is: {division_result}")
